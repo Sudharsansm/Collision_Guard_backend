@@ -1,0 +1,119 @@
+{
+ "n_events": 2389,
+ "threshold_high": -7.14597946374791,
+ "threshold_watch": -9.14597946374791,
+ "high_risk_definition_log10": -6.0,
+ "actual_high_events": 83,
+ "mae": 2.8769875080059766,
+ "rmse": 5.114525722428556,
+ "baseline_mae_constant": 8.921253781872567,
+ "high_only": {
+  "tp": 33,
+  "fp": 44,
+  "fn": 50,
+  "tn": 2262,
+  "recall": 0.39759036144578314,
+  "precision": 0.42857142857142855
+ },
+ "high_or_watch": {
+  "tp": 53,
+  "fp": 173,
+  "fn": 30,
+  "tn": 2133,
+  "recall": 0.6385542168674698,
+  "precision": 0.2345132743362832
+ },
+ "levels": {
+  "LOW": 2163,
+  "WATCH": 149,
+  "HIGH": 77
+ },
+ "actual_high_by_level": {
+  "HIGH": 33,
+  "LOW": 30,
+  "WATCH": 20
+ },
+ "hist": {
+  "edges": [
+   -30.01,
+   -25,
+   -20,
+   -15,
+   -10,
+   -6,
+   -4,
+   0.01
+  ],
+  "predicted": [
+   1277,
+   312,
+   261,
+   260,
+   260,
+   19,
+   0
+  ],
+  "actual": [
+   1513,
+   55,
+   67,
+   274,
+   397,
+   81,
+   2
+  ]
+ },
+ "missed_high": [
+  {
+   "event_id": 2563,
+   "prediction": -18.447044028051128,
+   "actual": -4.187956102069774
+  },
+  {
+   "event_id": 5462,
+   "prediction": -16.265967100923948,
+   "actual": -4.319211388493319
+  },
+  {
+   "event_id": 8664,
+   "prediction": -15.41449144233619,
+   "actual": -4.452348341640032
+  },
+  {
+   "event_id": 11953,
+   "prediction": -18.481811221247042,
+   "actual": -4.453333974929816
+  },
+  {
+   "event_id": 10184,
+   "prediction": -11.409711017095496,
+   "actual": -4.5036239459876
+  },
+  {
+   "event_id": 11851,
+   "prediction": -14.273637525463807,
+   "actual": -4.674895017028591
+  },
+  {
+   "event_id": 10778,
+   "prediction": -15.453066001436865,
+   "actual": -4.723768042078167
+  },
+  {
+   "event_id": 1476,
+   "prediction": -10.696986568913383,
+   "actual": -4.7505570385574165
+  },
+  {
+   "event_id": 866,
+   "prediction": -18.561826752568766,
+   "actual": -4.941573975542996
+  },
+  {
+   "event_id": 11915,
+   "prediction": -13.668814144055657,
+   "actual": -4.96818772866963
+  }
+ ],
+ "note": "Evaluated on events never seen in training. 'High risk' means a final risk of 1 in a million or worse (log10 >= -6)."
+}

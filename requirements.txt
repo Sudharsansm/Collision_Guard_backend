@@ -1,0 +1,10 @@
+# scikit-learn must match the version the model was trained with (Kaggle used 1.6.1)
+scikit-learn==1.6.1
+numpy
+pandas
+joblib
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+pytest
